@@ -21,3 +21,4 @@ A beginner-friendly Machine Learning web application built with Python, scikit-l
 1. Install the required libraries:
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn joblib streamlit
+   > **Note on Model File Size:** `loan_approval_model.joblib` (~42 MB) exceeds GitHub's 25 MB browser upload limit, so `web.py`, `feature_columns.joblib`, and `README.md` are uploaded here. Run the model training notebook/script to generate `loan_approval_model.joblib` locally before launching `streamlit run web.py`.
